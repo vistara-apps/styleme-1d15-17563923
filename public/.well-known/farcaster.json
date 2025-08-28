@@ -10,14 +10,14 @@
     "subtitle": "Built with Zara",
     "description": "StyleMe is a Base Mini App built with Zara.",
     "iconUrl": "https://0co.to/images/zara-2.png",
-    "homeUrl": "https://1d15deb6-f55a-48d0-a6db-0ed91a22865d.vistara.dev",
-    "splashImageUrl": "https://dummyimage.com/200x200/0a0b0d/ffffff.png&text=Splash",
+    "homeUrl": "https://1d15deb6f55a48d0a6db0ed91a22865d-o1su-g9ubv8gvx-vistara.vercel.app",
+    "splashImageUrl": "https://1d15deb6f55a48d0a6db0ed91a22865d-o1su-g9ubv8gvx-vistara.vercel.app/splash.png",
     "splashBackgroundColor": "#000000",
-    "heroImageUrl": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Hero",
+    "heroImageUrl": "https://1d15deb6f55a48d0a6db0ed91a22865d-o1su-g9ubv8gvx-vistara.vercel.app/image.png",
     "tagline": "StyleMe",
     "screenshotUrls": [
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot1",
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot2"
+      "https://1d15deb6f55a48d0a6db0ed91a22865d-o1su-g9ubv8gvx-vistara.vercel.app/screenshot.png",
+      "https://1d15deb6f55a48d0a6db0ed91a22865d-o1su-g9ubv8gvx-vistara.vercel.app/screenshot.png"
     ],
     "primaryCategory": "social",
     "tags": [
@@ -25,6 +25,6 @@
       "miniapp",
       "onchainkit"
     ],
-    "webhookUrl": "https://1d15deb6-f55a-48d0-a6db-0ed91a22865d.vistara.dev/api/webhook"
+    "webhookUrl": "https://1d15deb6f55a48d0a6db0ed91a22865d-o1su-g9ubv8gvx-vistara.vercel.app/api/webhook"
   }
 }
